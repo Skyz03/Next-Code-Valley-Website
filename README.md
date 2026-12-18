@@ -1,35 +1,25 @@
-# ✅ **Step-by-Step: Run, Build & Deploy (React Project Only)**
+# Code Valley Nepal: Company Website
 
-### **1. Install dependencies**
+The production marketing website for **Code Valley Nepal Solutions**, a software company in Nepal. Built with **Next.js** and animated with **GSAP**.
+
+![Next.js](https://img.shields.io/badge/Next.js_16-000?logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React_19-20232A?logo=react&logoColor=61DAFB) ![GSAP](https://img.shields.io/badge/GSAP-88CE02?logo=greensock&logoColor=black) ![Swiper](https://img.shields.io/badge/Swiper-6332F6?logo=swiper&logoColor=white)
+
+## Sections
+
+Hero and navigation, about, services, why choose us, offer, pricing, video, partners, testimonials, FAQ, blog and footer. Inner pages live under `app/inner_pages`.
+
+## Highlights
+
+- **GSAP animations** with a custom cursor and a page loader
+- **Swiper** carousels for testimonials and partners
+- A **component-per-section** structure that's easy for the client to maintain
+- ESLint and Prettier configured
+
+## Getting started
 
 ```bash
 npm install
+npm run dev     # development
+npm run build   # production build
+npm start       # serve the build
 ```
-
----
-
-### **2. Run the project locally**
-
-```bash
-npm run start
-```
-
----
-
-### **3. Build the production version**
-
-```bash
-npm run build
-```
-
-This will generate a **build/** folder.
-
----
-
-### **4. Deploy**
-
-Upload / copy the **build/** folder to your hosting provider (Netlify, Vercel, Firebase, S3, cPanel, Nginx/Apache server, etc.).
-
----
-
-If you want, I can also write a **deploy script**, **Dockerfile**, or instructions for a specific hosting platform.
